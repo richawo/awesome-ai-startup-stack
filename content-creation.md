@@ -169,6 +169,7 @@
 ## AI Image Generation
 
 - [Midjourney](https://www.midjourney.com) — Best-in-class aesthetic. Discord-based + web.
+- [Nor Canvas](https://norcanvas.com/) — Hosted infinite-canvas workbench for generating and recombining AI images and short videos.
 - [DALL-E (OpenAI)](https://openai.com/dall-e-3) — Now inside ChatGPT.
 - [Imagen (Google)](https://deepmind.google/technologies/imagen-3/) — Google's text-to-image.
 - [Flux (Black Forest Labs)](https://blackforestlabs.ai) — Top open-weight image model.
