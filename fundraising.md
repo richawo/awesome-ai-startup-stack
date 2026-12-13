@@ -127,6 +127,7 @@
 - [Techstars](https://www.techstars.com) — Distributed accelerator network.
 - [500 Global (was 500 Startups)](https://500.co) — Global accelerator + investor.
 - [Antler](https://www.antler.co) — Co-founder matchmaking + funding.
+- [Creditable](https://creditable.vc/apply) — Funds a $200/month AI plan and offers peer support under a proposed 7% equity agreement.
 - [Entrepreneur First (EF)](https://www.joinef.com) — Pre-team accelerator.
 - [South Park Commons](https://www.southparkcommons.com) — Member-funded community.
 - [Founders Inc](https://founders.inc) — Hard-tech accelerator.
