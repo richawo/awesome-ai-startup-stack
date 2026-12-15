@@ -54,8 +54,8 @@
 - [AIToolboxx](https://www.aitoolboxx.com) — AI tool directory.
 - [SaaSWorthy AI](https://www.saasworthy.com) — SaaSWorthy's AI tools section.
 - [GPTE](https://gpte.ai) — AI tools list with use-case filtering.
-- [AITrustList](https://aitrustlist.com) — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date..
-- [AIHuntList](https://aihuntlist.com) — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings..
+- [AITrustList](https://aitrustlist.com) — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
+- [AIHuntList](https://aihuntlist.com) — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
 
 ## SaaS and B2B review platforms
 
