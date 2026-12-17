@@ -34,6 +34,7 @@ Tools that convert spoken audio into typed text.
 - [Superwhisper](https://superwhisper.com) — Local Whisper-based dictation for Mac.
 - [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) — Whisper transcription app for Mac.
 - [BetterDictation](https://betterdictation.com) — Mac dictation app.
+- [DictaFlow](https://dictaflow.io) — Hold-to-talk dictation with a Windows Typing Mode for Citrix and remote desktops that block clipboard paste.
 - [Whisper](https://github.com/openai/whisper) — OpenAI's open-source automatic speech recognition model.
 - [Talon Voice](https://talonvoice.com) — Voice-driven computer control, including coding by voice.
 - [Dragon Professional](https://www.nuance.com/dragon.html) — Speech recognition for medical, legal, and enterprise use.
