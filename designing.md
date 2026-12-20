@@ -88,6 +88,7 @@
 
 ## AI Design Generators
 
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) — Draft customer-facing product visuals from reference photos in a branded web workspace.
 - [Claude Design](https://claude.ai/design/) — Anthropic Labs' visual prototyping tool. Extracts a design system from your codebase, then generates designs, prototypes, slides, and one-pagers as real HTML/CSS/JS.
 - [v0 (Vercel)](https://v0.dev) — AI UI generator.
 - [Bolt.new](https://bolt.new) — AI full-stack app builder.
