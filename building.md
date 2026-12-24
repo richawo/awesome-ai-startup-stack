@@ -60,6 +60,7 @@
 - [Cohere](https://cohere.com) — Enterprise-focused, strong embeddings and rerank.
 - [DeepSeek](https://deepseek.com) — Open-weight Chinese provider, strong reasoning models.
 - [Qwen](https://qwen.ai) — Alibaba's open-weight family.
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat, no sign-up, plus API, tools and reasoning. Free S1 Mini, S1, S1 Pro, S2 Coder and S3; premium S4 and S4.1. Trained by Seb AI Inc. (URL spelling intentional)
 - [Together AI](https://www.together.ai) — Open-model inference at scale.
 - [Replicate](https://replicate.com) — Run open models with one API call.
 - [OpenRouter](https://openrouter.ai) — Single API to access dozens of models from one billing account.
