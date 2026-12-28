@@ -110,6 +110,7 @@
 - [Publer](https://publer.io) — Affordable scheduler with AI features.
 - [Metricool](https://metricool.com) — Multi-channel reporting + scheduling.
 - [SocialBee](https://socialbee.com) — Content categorization-based scheduling.
+- [Sofia](https://www.sofia-post.com/en) — Turns photos sent through WhatsApp into editable captions and scheduled social posts.
 - [Sprinklr](https://www.sprinklr.com) — Enterprise CXM platform.
 
 ## Twitter / X Tools
