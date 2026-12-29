@@ -183,6 +183,7 @@
 - [Automatic1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) — The classic SD web UI.
 - [Photoroom](https://www.photoroom.com) — AI background removal + photo edits.
 
+- [GPT Image 2](https://image-2.org/) — Posters, product packshots, thumbnails, and accurate typography with 1 free daily render and no sign-up required.
 ## Photo Editing
 
 - [Photoshop](https://www.adobe.com/products/photoshop.html) — Industry standard.
