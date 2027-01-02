@@ -53,6 +53,7 @@
 - [Captions](https://www.captions.ai) — Mobile-first AI video editor.
 - [Hour One](https://hourone.ai) — AI presenter videos.
 - [D-ID](https://www.d-id.com) — Talking-head AI from photos.
+- [GenPlenty](https://genplenty.com/) — Animate product photos and compare credit estimates across resolutions before rendering a clip.
 - [Tavus](https://www.tavus.io) — Personalized AI video at scale.
 - [Higgsfield](https://higgsfield.ai) — Cinematic AI video.
 - [Kling](https://kling.kuaishou.com/en) — Chinese AI video model.
